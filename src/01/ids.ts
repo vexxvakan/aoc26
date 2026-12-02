@@ -1,4 +1,4 @@
-export const IDS: readonly number[] = [
+const IDS: readonly number[] = [
   540, 167, 250, 317, 936, 734, 201, 912, 590, 518, 865, 215, 522, 907, 747, 189, 487, 467, 777, 571,
   444, 830, 828, 560, 834, 319, 821, 247, 763, 122, 233, 661, 210, 421, 386, 125, 243, 587, 601, 954,
   673, 210, 496, 349, 401, 396, 981, 662, 137, 159, 136, 601, 288, 811, 593, 815, 824, 871, 806, 487,
@@ -102,36 +102,4 @@ export const IDS: readonly number[] = [
   719, 629, 313,
 ]
 
-function sortIds(ids: readonly number[] = IDS){
-	const count = new Map<number, number>()
-	const sorted = ids.toSorted().map((id) => {
-		const current = count.get(id)
-		if (current){
-			count.set(id, current + 1)
-		} else {
-			count.getOrInsert(id, 1)
-		}
-
-		return id
-	})
-	const entries = [...count].sort((a, b) => b[1] - a[1])
-	const top = entries.slice(0, 3).map(([id]) => id)
-	const bot = entries.slice(-3).map(([id]) => id)
-	const mulTop = top.reduce((acc, id) => acc * id, 1)
-	const mulBot = bot.reduce((acc, id) => acc * id, 1)
-
-	console.log(entries.reverse())
-
-	console.log("Top 3: ", top)
-	console.log("Bottom 3: ", bot)
-	console.log("Result Top: ", mulTop)
-	console.log("Result Bottom: ", mulBot)
-
-	return sorted
-}
-
-function dayOne(){
-	sortIds()
-}
-
-export { dayOne }
+export { IDS }
