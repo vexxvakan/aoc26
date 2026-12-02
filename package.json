@@ -1,0 +1,16 @@
+{
+  "name": "aoc26",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/main.ts",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5"
+  },
+  "peerDependencies": {
+    "typescript": "7.0.2"
+  }
+}
