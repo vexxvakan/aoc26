@@ -18,12 +18,8 @@ function dayOne(ids: readonly number[] = IDS){
 	const mulTop = top.reduce((acc, id) => acc * id, 1)
 	const mulBot = bot.reduce((acc, id) => acc * id, 1)
 
-	console.log(entries.reverse())
-
 	console.log("Top 3: ", top, "Result: ", mulTop)
-	console.log("Bottom 3: ", bot)
-
-	console.log("Result Bottom: ", mulBot)
+	console.log("Bottom 3: ", bot, "Result Bottom: ", mulBot)
 
 	return sorted
 }
